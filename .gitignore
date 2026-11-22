@@ -1,0 +1,20 @@
+# Compiled Verilog simulation files
+*.vvp
+
+# Simulation waveform dumps
+*.vcd
+
+# Regression build directory
+sim/regression_probe/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor files
+.vscode/
+.idea/

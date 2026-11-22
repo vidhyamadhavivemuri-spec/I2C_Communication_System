@@ -1,0 +1,40 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * i2c sda bus capacitance experiment
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.3
+sda                                        3.3
+gate                                         0
+vg#branch                                    0
+vdd#branch                        -3.44134e-12
+
+
+No. of Data Rows : 6076
+
+  Measurements for Transient Analysis
+
+t30                 =   3.03924e-05
+t70                 =   3.12321e-05
+rise_30_70          =  8.39665e-07
+
+
+Total analysis time (seconds) = 0.0543215
+
+Total elapsed time (seconds) = 0.277 
+
+Total DRAM available = 6030.262 MB.
+DRAM currently available =  731.809 MB.
+Maximum ngspice program size =   15.699 MB.
+Current ngspice program size =   15.699 MB.
+

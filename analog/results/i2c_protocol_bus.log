@@ -1,0 +1,94 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * i2c protocol-level analog bus simulation
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.3
+sda                                        3.3
+scl                                        3.3
+gate_scl                                     0
+gate_master                                  0
+gate_slave                                   0
+vg_slave#branch                              0
+vg_master#branch                             0
+vg_scl#branch                                0
+vdd#branch                                   0
+
+
+No. of Data Rows : 22314
+
+  Measurements for Transient Analysis
+
+sda_low             =  2.959198e-03
+sda_high            =  3.299272e+00
+scl_low             =  2.960379e-03
+scl_high            =  3.188108e+00
+sda_t30             =   5.48391e-06
+sda_t70             =   5.96855e-06
+sda_rise            =  4.84644e-07
+scl_t30             =   1.04326e-05
+scl_t70             =   1.08740e-05
+scl_rise            =  4.41431e-07
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.3
+sda                                        3.3
+scl                                        3.3
+gate_scl                                     0
+gate_master                                  0
+gate_slave                                   0
+vg_slave#branch                              0
+vg_master#branch                             0
+vg_scl#branch                                0
+vdd#branch                                   0
+
+
+No. of Data Rows : 22314
+
+  Measurements for Transient Analysis
+
+sda_low             =  2.959198e-03
+sda_high            =  3.299272e+00
+scl_low             =  2.960379e-03
+scl_high            =  3.188108e+00
+sda_t30             =   5.48391e-06
+sda_t70             =   5.96855e-06
+sda_rise            =Netlist line no. 87:
+insertnumber: fails.
+  s = ".meas tran sda_rise param=    4.846438056960823e-07   " u="  4.846438056960823e-07  " id=0
+   failed
+scl_t30             =   1.04326e-05
+scl_t70             =   1.08740e-05
+scl_rise            =Netlist line no. 91:
+insertnumber: fails.
+  s = ".meas tran scl_rise param=    4.414309526826579e-07   " u="  4.414309526826579e-07  " id=0
+   failed
+
+
+Total analysis time (seconds) = 0.541797
+
+Total elapsed time (seconds) = 0.710 
+
+Total DRAM available = 6030.262 MB.
+DRAM currently available =  722.492 MB.
+Maximum ngspice program size =   21.531 MB.
+Current ngspice program size =   20.629 MB.
+

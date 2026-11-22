@@ -1,0 +1,40 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * i2c sda open-drain pull-up experiment
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.3
+sda                                        3.3
+gate                                         0
+vg#branch                                    0
+vdd#branch                        -3.44134e-12
+
+
+No. of Data Rows : 6079
+
+  Measurements for Transient Analysis
+
+t30                 =   3.02225e-05
+t70                 =   3.06639e-05
+rise_30_70          =  4.41433e-07
+
+
+Total analysis time (seconds) = 0.0379045
+
+Total elapsed time (seconds) = 0.349 
+
+Total DRAM available = 6030.262 MB.
+DRAM currently available =  675.691 MB.
+Maximum ngspice program size =   15.750 MB.
+Current ngspice program size =   15.750 MB.
+

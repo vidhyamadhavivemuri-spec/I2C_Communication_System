@@ -1,0 +1,17 @@
+* I2C SDA bus capacitance experiment
+
+.include "C:/FOSSEE/eSim/library/deviceModelLibrary/MOS/MOSFET_2N7002.lib"
+
+VDD vdd 0 DC 3.3
+R1 vdd sda 4.7k
+C1 sda 0 300p
+VG gate 0 PULSE(0 5 10u 10n 10n 20u 40u)
+
+M1 sda gate 0 0 2N7002
+
+.tran 10n 60u
+.meas tran t30 WHEN v(sda)=0.99 RISE=1
+.meas tran t70 WHEN v(sda)=2.31 RISE=1
+.meas tran rise_30_70 PARAM='t70-t30'
+
+.end

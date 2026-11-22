@@ -1,0 +1,42 @@
+* I2C Dual SDA-SCL Open-Drain Bus Model
+
+.include "C:/FOSSEE/eSim/library/deviceModelLibrary/MOS/MOSFET_2N7002.lib"
+
+* 3.3V supply
+VDD vdd 0 DC 3.3
+
+* SDA bus
+R_SDA vdd sda 4.7k
+C_SDA sda 0 100p
+VG_SDA gate_sda 0 PULSE(0 5 10u 10n 10n 20u 40u)
+M_SDA sda gate_sda 0 0 2N7002
+
+* SCL bus
+R_SCL vdd scl 4.7k
+C_SCL scl 0 100p
+VG_SCL gate_scl 0 PULSE(0 5 5u 10n 10n 5u 10u)
+M_SCL scl gate_scl 0 0 2N7002
+
+* Transient simulation
+.tran 10n 60u
+
+* SDA rise-time measurement
+.meas tran sda_t30 WHEN v(sda)=0.99 RISE=1
+.meas tran sda_t70 WHEN v(sda)=2.31 RISE=1
+.meas tran sda_rise PARAM='sda_t70-sda_t30'
+
+* SCL rise-time measurement
+.meas tran scl_t30 WHEN v(scl)=0.99 RISE=1
+.meas tran scl_t70 WHEN v(scl)=2.31 RISE=1
+.meas tran scl_rise PARAM='scl_t70-scl_t30'
+
+* Bus voltage measurements
+.meas tran sda_low FIND v(sda) AT=20u
+.meas tran sda_high FIND v(sda) AT=39u
+
+.meas tran scl_low FIND v(scl) AT=7u
+.meas tran scl_high FIND v(scl) AT=14u
+.end
+
+
+

@@ -1,0 +1,50 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * i2c dual sda-scl open-drain bus model
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.3
+sda                                        3.3
+gate_sda                                     0
+scl                                        3.3
+gate_scl                                     0
+vg_scl#branch                                0
+vg_sda#branch                                0
+vdd#branch                        -6.87757e-12
+
+
+No. of Data Rows : 6290
+
+  Measurements for Transient Analysis
+
+sda_t30             =   3.02225e-05
+sda_t70             =   3.06640e-05
+sda_rise            =  4.41431e-07
+scl_t30             =   1.02225e-05
+scl_t70             =   1.06639e-05
+scl_rise            =  4.41419e-07
+sda_low             =  2.960378e-03
+sda_high            =  3.300000e+00
+scl_low             =  2.960219e-03
+scl_high            =  3.298463e+00
+
+
+Total analysis time (seconds) = 0.0697134
+
+Total elapsed time (seconds) = 0.150 
+
+Total DRAM available = 6030.262 MB.
+DRAM currently available =  695.039 MB.
+Maximum ngspice program size =   18.082 MB.
+Current ngspice program size =   18.082 MB.
+
