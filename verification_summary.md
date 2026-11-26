@@ -1,12 +1,12 @@
 
 
-\# I2C Master-Slave Communication
+# I2C Master-Slave Communication
 
-\## Final Project Verification Summary
+## Final Project Verification Summary
 
 
 
-\### 1. Project Overview
+### 1. Project Overview
 
 
 
@@ -20,21 +20,23 @@ ngspice and the eSim library's 2N7002 MOSFET model.
 
 The project includes:
 
-\- Digital I2C master and slave implementation.
+- Digital I2C master and slave implementation.
 
-\- Open-drain SDA and SCL bus modelling.
+- Open-drain SDA and SCL bus modelling.
 
-\- Address and data transmission.
+- Address and data transmission.
 
-\- ACK and NACK verification.
+- ACK and NACK verification.
 
-\- START and STOP condition verification.
+- START and STOP condition verification.
 
-\- Analog bus simulation and rise-time analysis.
+- Analog bus simulation and rise-time analysis.
 
 
 
-\### 2. Digital Verification
+### 2. Digital Verification
+
+The project contains 27 testbench files. The following table summarizes the major verification categories covered by the regression suite.
 
 
 
@@ -84,7 +86,7 @@ The project includes:
 
 
 
-\### 3. Analog Verification
+### 3. Analog Verification
 
 
 
@@ -136,7 +138,7 @@ Both SDA and SCL satisfy the 1 us Standard-mode rise-time limit.
 
 
 
-\### 4. Pull-up Resistance Analysis
+### 4. Pull-up Resistance Analysis
 
 
 
@@ -160,7 +162,7 @@ Observation: Increasing pull-up resistance increases bus rise time.
 
 
 
-\### 5. Bus Capacitance Analysis
+### 5. Bus Capacitance Analysis
 
 
 
@@ -192,23 +194,23 @@ between 240.2 pF and 240.3 pF for the selected model and circuit.
 
 
 
-\### 6. Protocol-Level Analog Verification
+### 6. Protocol-Level Analog Verification
 
 
 
 The analog bus waveform represents:
 
-1\. START
+1. START
 
-2\. Address 0xA0
+2. Address 0xA0
 
-3\. Address ACK
+3. Address ACK
 
-4\. Data 0xA5
+4. Data 0xA5
 
-5\. Data ACK
+5. Data ACK
 
-6\. STOP
+6. STOP
 
 
 
@@ -220,27 +222,27 @@ not an automatic mixed-signal co-simulation.
 
 
 
-\### 7. Simulation Tools
+### 7. Simulation Tools
 
 
 
-\- Verilog HDL
+- Verilog HDL
 
-\- Icarus Verilog
+- Icarus Verilog
 
-\- ngspice
+- ngspice
 
-\- eSim 2N7002 MOSFET model
+- eSim 2N7002 MOSFET model
 
-\- Python
+- Python
 
-\- NumPy
+- NumPy
 
-\- Matplotlib
+- Matplotlib
 
 
 
-\### 8. Conclusion
+### 8. Conclusion
 
 
 
@@ -261,6 +263,3 @@ rise-time characteristics.
 The combined results provide digital protocol verification
 
 and separate analog electrical verification of the I2C system.
-
-
-

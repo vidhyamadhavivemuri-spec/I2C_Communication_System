@@ -19,26 +19,73 @@ This project implements an I2C master-slave communication system using Verilog H
 
 - `rtl/` - Verilog design modules
 - `sim/` - Verilog testbenches
+- `sim/regression_probe/` - Generated regression executables and logs
 - `analog/simulation/` - SPICE netlists and plotting script
 - `analog/results/` - Simulation results, reports and plots
-- `verification_summary.md` - Digital verification summary
+- `esim/` - eSim schematic, project file and MOSFET model
+- `run_regression.ps1` - Automated digital regression script
+- `verification_summary.md` - Digital verification and analog analysis summary
 
 ## Tools Used
 
 - Verilog HDL
-- Icarus Verilog
-- eSim
+- Icarus Verilog 14.0
+- eSim 2.6
 - ngspice
 - Python
 - Matplotlib
 
 ## Digital Verification
 
-The project contains 27 testbenches.
+The project contains 27 Verilog testbenches.
 
 **Latest regression result: 27 passed, 0 failed.**
 
-The tests cover master-slave communication, address matching, data transfer, ACK/NACK handling, timing, START/STOP conditions and error handling.
+The tests cover:
+- Clock divider and frequency generation
+- Master and slave controller operation
+- Address transmission and reception
+- Data transmission and reception
+- ACK/NACK handling
+- START and STOP conditions
+- SCL edge generation and timing
+- Back-to-back transactions
+- Bus conditions and integration scenarios
+
+### Running the Regression Tests
+
+The automated regression script is provided as `run_regression.ps1`.
+
+**Prerequisites:**
+- Windows PowerShell
+- Icarus Verilog compiler (`iverilog.exe`)
+- Icarus Verilog runtime (`vvp.exe`)
+
+The script uses the default eSim installation paths for Icarus Verilog. If Icarus Verilog is installed elsewhere, update the executable paths at the beginning of `run_regression.ps1`.
+
+From the project root directory, execute:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\run_regression.ps1"
+```
+
+The script:
+1. Compiles each testbench with the RTL modules.
+2. Runs the compiled simulation.
+3. Checks compilation errors, simulation exit codes and failure messages.
+4. Reports individual test results.
+5. Displays the final regression summary.
+
+Generated simulation executables and individual logs are stored in `sim/regression_probe/`.
+
+### Latest Regression Results
+
+| Metric | Result |
+|---|---:|
+| Total testbenches | 27 |
+| Passed | 27 |
+| Failed | 0 |
+| Pass rate | 100% |
 
 ## Analog Verification
 
