@@ -89,3 +89,44 @@ plt.close(fig)
 print("Annotated waveform plots generated successfully:")
 print(OUTPUT_DIR / "i2c_annotated_protocol_waveforms.png")
 print(OUTPUT_DIR / "i2c_gate_control.png")
+
+# Plot 3: SDA and SCL 30%-70% rise-time analysis
+
+fig, axes = plt.subplots(2, 1, figsize=(12, 8))
+
+threshold_30 = 0.99
+threshold_70 = 2.31
+
+rise_data = [
+    ("SDA", sda, 5.483906, 5.968550, 484.644),
+    ("SCL", scl, 10.43256, 10.87399, 441.431),
+]
+
+for ax, (name, signal, t30, t70, rise_ns) in zip(axes, rise_data):
+    mask = (time_us >= t30) & (time_us <= t70)
+
+    ax.plot(time_us, signal, label=f"{name} voltage", linewidth=1.6)
+    ax.axhline(threshold_30, linestyle="--", label="30% threshold (0.99 V)")
+    ax.axhline(threshold_70, linestyle="--", label="70% threshold (2.31 V)")
+    ax.axvline(t30, linestyle=":", label="30% crossing")
+    ax.axvline(t70, linestyle=":", label="70% crossing")
+
+    ax.set_title(f"{name} Rise Time: {rise_ns:.3f} ns")
+    ax.set_xlabel("Time (µs)")
+    ax.set_ylabel("Voltage (V)")
+    ax.set_xlim(t30 - 0.5, t70 + 0.5)
+    ax.set_ylim(-0.1, 3.5)
+    ax.grid(True, alpha=0.3)
+    ax.legend()
+
+fig.suptitle("I2C Bus Rise-Time Analysis (30%-70%)")
+fig.tight_layout()
+
+fig.savefig(
+    OUTPUT_DIR / "i2c_rise_time_analysis.png",
+    dpi=300
+)
+plt.close(fig)
+
+print("Rise-time analysis plot generated successfully:")
+print(OUTPUT_DIR / "i2c_rise_time_analysis.png")

@@ -33,12 +33,8 @@ sda_low             =  2.959198e-03
 sda_high            =  3.299272e+00
 scl_low             =  2.960379e-03
 scl_high            =  3.188108e+00
-sda_t30             =   5.48391e-06
-sda_t70             =   5.96855e-06
-sda_rise            =  4.84644e-07
-scl_t30             =   1.04326e-05
-scl_t70             =   1.08740e-05
-scl_rise            =  4.41431e-07
+sda_rise            =  4.846438e-07 targ=  5.968550e-06 trig=  5.483906e-06
+scl_rise            =  4.414310e-07 targ=  1.087399e-05 trig=  1.043256e-05
 
 Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
 
@@ -69,26 +65,16 @@ sda_low             =  2.959198e-03
 sda_high            =  3.299272e+00
 scl_low             =  2.960379e-03
 scl_high            =  3.188108e+00
-sda_t30             =   5.48391e-06
-sda_t70             =   5.96855e-06
-sda_rise            =Netlist line no. 87:
-insertnumber: fails.
-  s = ".meas tran sda_rise param=    4.846438056960823e-07   " u="  4.846438056960823e-07  " id=0
-   failed
-scl_t30             =   1.04326e-05
-scl_t70             =   1.08740e-05
-scl_rise            =Netlist line no. 91:
-insertnumber: fails.
-  s = ".meas tran scl_rise param=    4.414309526826579e-07   " u="  4.414309526826579e-07  " id=0
-   failed
+sda_rise            =  4.846438e-07 targ=  5.968550e-06 trig=  5.483906e-06
+scl_rise            =  4.414310e-07 targ=  1.087399e-05 trig=  1.043256e-05
 
 
-Total analysis time (seconds) = 0.541797
+Total analysis time (seconds) = 1.34816
 
-Total elapsed time (seconds) = 0.710 
+Total elapsed time (seconds) = 2.886
 
 Total DRAM available = 6030.262 MB.
-DRAM currently available =  722.492 MB.
-Maximum ngspice program size =   21.531 MB.
-Current ngspice program size =   20.629 MB.
+DRAM currently available =  909.215 MB.
+Maximum ngspice program size =   21.539 MB.
+Current ngspice program size =   20.637 MB.
 

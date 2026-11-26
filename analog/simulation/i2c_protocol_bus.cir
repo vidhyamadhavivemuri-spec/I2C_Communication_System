@@ -82,13 +82,10 @@ VG_SLAVE gate_slave 0 PWL(
 .meas tran scl_high FIND v(scl) AT=12u
 
 * 30%-70% rise-time measurements
-.meas tran sda_t30 WHEN v(sda)=0.99 RISE=1
-.meas tran sda_t70 WHEN v(sda)=2.31 RISE=1
-.meas tran sda_rise PARAM='sda_t70-sda_t30'
+* 30%-70% rise-time measurements
+.meas tran sda_rise TRIG v(sda) VAL=0.99 RISE=1 TARG v(sda) VAL=2.31 RISE=1
 
-.meas tran scl_t30 WHEN v(scl)=0.99 RISE=1
-.meas tran scl_t70 WHEN v(scl)=2.31 RISE=1
-.meas tran scl_rise PARAM='scl_t70-scl_t30'
+.meas tran scl_rise TRIG v(scl) VAL=0.99 RISE=1 TARG v(scl) VAL=2.31 RISE=1
 
 .control
 set wr_singlescale
