@@ -19,7 +19,6 @@ This project implements an I2C master-slave communication system using Verilog H
 
 - `rtl/` - Verilog design modules
 - `sim/` - Verilog testbenches
-- `sim/regression_probe/` - Generated regression executables and logs
 - `analog/simulation/` - SPICE netlists and plotting script
 - `analog/results/` - Simulation results, reports and plots
 - `esim/` - eSim schematic, project file and MOSFET model
